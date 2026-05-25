@@ -1,0 +1,15 @@
+id = "numbat"
+name = "Numbat"
+description = "Numbat support."
+version = "1.0.0"
+schema_version = 1
+authors = ["everdrone <hello@neurocore.xyz>"]
+repository = "https://github.com/everdrone/zed-numbat"
+
+[grammars.numbat]
+repository = "https://github.com/irevoire/tree-sitter-numbat"
+commit = "4d9ce55767f7cc2a0ef97dd070de7e4519920607"
+
+[language_servers.numbat-lsp]
+name = "Numbat LSP"
+languages = ["Numbat"]
